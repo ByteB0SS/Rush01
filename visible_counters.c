@@ -6,11 +6,13 @@
 /*   By: rernesto <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/25 14:14:11 by rernesto          #+#    #+#             */
-/*   Updated: 2026/04/25 14:36:29 by rernesto         ###   ########.fr       */
+/*   Updated: 2026/04/26 17:55:29 by rernesto         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	count_visible_left(int row)
+#include "rush.h"
+
+int	count_visible_left(int grid[4][4], int row)
 {
 	int	i;
 	int	max;
@@ -31,7 +33,7 @@ int	count_visible_left(int row)
 	return (count);
 }
 
-int	count_visible_right(int row)
+int	count_visible_right(int grid[4][4], int row)
 {
 	int	i;
 	int	max;
@@ -52,7 +54,7 @@ int	count_visible_right(int row)
 	return (count);
 }
 
-int	count_visible_up(int col)
+int	count_visible_up(int grid[4][4], int col)
 {
 	int	i;
 	int	max;
@@ -73,7 +75,7 @@ int	count_visible_up(int col)
 	return (count);
 }
 
-int	count_visible_down(int col)
+int	count_visible_down(int grid[4][4], int col)
 {
 	int	i;
 	int	max;

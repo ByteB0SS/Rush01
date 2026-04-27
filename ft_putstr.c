@@ -6,9 +6,11 @@
 /*   By: rernesto <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/25 12:52:54 by rernesto          #+#    #+#             */
-/*   Updated: 2026/04/25 13:19:26 by rernesto         ###   ########.fr       */
+/*   Updated: 2026/04/26 15:25:40 by rernesto         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include <unistd.h>
 
 void	ft_putstr(char *str)
 {
@@ -16,5 +18,8 @@ void	ft_putstr(char *str)
 
 	c = 0;
 	while (str[c] != '\0')
+	{
 		write(1, &str[c], 1);
+		c++;
+	}
 }
